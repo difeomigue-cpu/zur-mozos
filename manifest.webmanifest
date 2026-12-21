@@ -1,0 +1,17 @@
+{
+  "name": "ZUR Mozos",
+  "short_name": "ZUR Mozos",
+  "description": "Toma de pedidos por carpa y mesa para ZUR Cocina Costeña",
+  "lang": "es-AR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d3faf8",
+  "theme_color": "#cd6527",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
